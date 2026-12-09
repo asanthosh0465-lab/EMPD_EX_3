@@ -48,9 +48,9 @@ Step 7.:- After generating the gcode format then follow the these instruction as
 Output:
  <img width="1590" height="922" alt="WhatsApp Image 2026-12-07 at 11 10 18 PM" src="https://github.com/user-attachments/assets/d4b9f52b-c26f-4007-80dc-1ed0ffd79112" />
 
-Name: Sanjai.K
+Name: GOKUL RAJ B
 
-Register Number: 26011808
+Register Number: 26018129
 
 RESULT:
 
